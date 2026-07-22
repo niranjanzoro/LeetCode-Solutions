@@ -12,9 +12,9 @@ public:
             for (int i = 0; i + len - 1 <= n; i++) {
                 int j = i + len - 1;
                 if (s[i] == s[j]) {
-                    if (len == 2 || dp[i + 1][j - 1] == 1) {
+                    if (len == 2 || dp[i + 1][j - 1] != 0) {
                         res++;
-                        dp[i][j] = 1;
+                        dp[i][j] =dp[i + 1][j - 1] +2;
                     }
                 }
             }
