@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0044-wildcard-matching](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
+| [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -27,4 +28,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 <!---LeetCode Topics End-->
