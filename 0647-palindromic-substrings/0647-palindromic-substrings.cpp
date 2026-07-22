@@ -4,17 +4,15 @@ public:
         int res = 0;
         int n = s.length();
         vector<vector<int>> dp(n, vector<int>(n, 0));
-        for (int i = 0; i < n; i++) {
-            res++;
-            dp[i][i] = 1;
-        }
-        for (int len = 2; len <= n; len++) {
-            for (int i = 0; i + len - 1 <= n; i++) {
-                int j = i + len - 1;
-                if (s[i] == s[j]) {
-                    if (len == 2 || dp[i + 1][j - 1] != 0) {
+        for (int diff = 0; diff < n; diff++) {
+            for (int i = 0, j = i + diff; j < n; j++, i++) {
+                if (i == j) {
+                    res++;
+                    dp[i][j] = 1;
+                } else if (s[i] == s[j]) {
+                    if (diff == 1 || dp[i + 1][j - 1] != 0) {
                         res++;
-                        dp[i][j] =dp[i + 1][j - 1] +2;
+                        dp[i][j] = dp[i + 1][j - 1] + 2;
                     }
                 }
             }
