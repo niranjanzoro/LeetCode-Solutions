@@ -1,10 +1,12 @@
 class Solution {
 public:
     int mySqrt(int x) {
-         long long i = 0, j = x,res=0;;
+        if(x==0)
+         return 0;
+        int i = 1, j = x,res=0;;
         while (i <= j) {
-            long long mid = i + (j - i) / 2;
-            if (mid*mid <= x){
+            int mid = i + (j - i) / 2;
+            if (mid <= x/mid){
                 res=mid;
                 i = mid + 1;
             }
