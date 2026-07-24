@@ -5,12 +5,12 @@ public:
         while (i <= j) {
             long long mid = i + (j - i) / 2;
             if (mid*mid <= x){
-                res=i;
+                res=mid;
                 i = mid + 1;
             }
             else
                 j = mid - 1;
         }
-        return j;
+        return res;
     }
 };
