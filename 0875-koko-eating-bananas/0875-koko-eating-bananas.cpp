@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool check(long long w, vector<int>& piles, int hours) {
+    bool check(int w, vector<int>& piles, int hours) {
         long long cnt = 0;
         for (auto& i : piles)
             cnt += (i + w - 1) / w;
@@ -11,7 +11,7 @@ public:
         int j = *max_element(piles.begin(), piles.end());
         int res = 0;
         while (i <= j) {
-            long long mid = i + (j - i) / 2;
+            int mid = i + (j - i) / 2;
             if (check(mid, piles, h)) {
                 i = mid + 1;
             } else {
