@@ -4,13 +4,10 @@ public:
         int i = 0, j = nums.size() - 1;
         while (i < j) {
             int mid = i + (j - i) / 2;
-            if (nums[i] <= nums[mid] && nums[mid] <= nums[j])
-                return nums[i];
-            else if (nums[i] <=nums[mid]) {
+            if (nums[j] < nums[mid])
                 i = mid + 1;
-            } else {
+            else
                 j = mid;
-            }
         }
         return nums[i];
     }
