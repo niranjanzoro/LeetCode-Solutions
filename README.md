@@ -81,8 +81,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0069-sqrtx/) | Easy |
+| [3536-maximum-product-of-two-digits](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0354-russian-doll-envelopes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
+| [3536-maximum-product-of-two-digits](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 <!---LeetCode Topics End-->
