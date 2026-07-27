@@ -15,7 +15,7 @@ public:
     unordered_map<int, int> mp;
     int n, curr ;
     TreeNode* solve(int i, int j, vector<int>& postorder) {
-        if (i > j || curr < 0)
+        if (i > j )
             return NULL;
         int val = postorder[curr--];
         int mid = mp[val];
