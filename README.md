@@ -128,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0589-n-ary-tree-preorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
+| [0951-flip-equivalent-binary-trees](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -140,6 +141,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0951-flip-equivalent-binary-trees](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -153,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
+| [0951-flip-equivalent-binary-trees](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
