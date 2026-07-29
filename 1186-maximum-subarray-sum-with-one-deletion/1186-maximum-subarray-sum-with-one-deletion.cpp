@@ -1,21 +1,26 @@
 class Solution {
 public:
+    vector<vector<int>> dp;
+    int rec(int i, vector<int>& arr, int state) {
+        if (i == arr.size())
+            return -1e9;
+        if (dp[i][state] != -1)
+            return dp[i][state];
+        int ans = arr[i];
+        if (state == 1)
+            ans = max(ans, rec(i + 1, arr, state) + arr[i]);
+        else
+            ans =
+                max({ans, rec(i + 1, arr, 1), rec(i + 1, arr, state) + arr[i]});
+        return dp[i][state] = ans;
+    }
     int maximumSum(vector<int>& arr) {
         int n = arr.size();
-        vector<int> front(n, -1), back(n, -1);
+        dp.resize(n, vector<int>(2, -1));
         int res = INT_MIN;
-        front[0]=arr[0];
-        for (int i = 1; i < n; i++) {
-            front[i] = max(front[i-1]+arr[i],arr[i]);
+        for (int i = 0; i < n; i++) {
+            res = max(res, rec(i, arr, 0));
         }
-        back[n-1]=arr[n-1];
-        for (int i = n-2; i >=0; i--) {
-            back[i] = max(arr[i],back[i+1]+arr[i]);
-        }
-        for(auto &i:front)
-         res=max(res,i);
-        for(int i=1;i<n-1;i++)
-         res=max(res,front[i-1]+back[i+1]);
         return res;
     }
 };
