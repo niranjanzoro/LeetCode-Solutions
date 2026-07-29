@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<vector<int>> dp;
     int rec(int i, vector<int>& arr, int state) {
-        if (i == arr.size())
+        if (i >= arr.size())
             return -1e9;
         if (dp[i][state] != -1)
             return dp[i][state];
@@ -10,9 +10,8 @@ public:
         if (state == 1)
             ans = max(ans, rec(i + 1, arr, state) + arr[i]);
         else
-            ans =
-                max({ans, rec(i + 1, arr, 1), rec(i + 1, arr, state) + arr[i]});
-        return dp[i][state] = ans;
+            ans = max(ans, rec(i + 1, arr, 1));
+        return dp[i][state] = max(ans, rec(i + 1, arr, state) + arr[i]);
     }
     int maximumSum(vector<int>& arr) {
         int n = arr.size();
