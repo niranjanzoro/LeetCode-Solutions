@@ -1,38 +1,32 @@
 class Trie {
 public:
-    vector<Trie*> arr;
     bool isend = false;
-    Trie() { arr.resize(26, nullptr); }
+    vector<Trie*> arr;
+    Trie() { arr.resize(26, NULL); }
     void insert(string word) {
         Trie* curr = this;
         for (char c : word) {
             if (!curr->arr[c - 'a'])
-                curr->arr[c - 'a'] = new Trie();
-            curr = curr->arr[c- 'a'];
+                curr->arr[c - 'a'] = new Trie;
+            curr = curr->arr[c - 'a'];
         }
         curr->isend = true;
     }
     bool search(string word) {
         Trie* curr = this;
-        int n = word.length();
-        for (int i = 0; i < n; i++) {
-            if (curr->arr[word[i] - 'a'])
-                curr = curr->arr[word[i] - 'a'];
-            else
-                break;
-            if (i == n - 1 && curr->isend)
-                return true;
+        for (char c : word) {
+            if (!curr->arr[c - 'a'])
+                return false;
+            curr = curr->arr[c - 'a'];
         }
-        return false;
+        return curr->isend;
     }
     bool startsWith(string word) {
         Trie* curr = this;
-        int n = word.length();
-        for (int i = 0; i < n; i++) {
-            if (curr->arr[word[i] - 'a'])
-                curr = curr->arr[word[i] - 'a'];
-            else
+        for (char c : word) {
+            if (!curr->arr[c - 'a'])
                 return false;
+            curr = curr->arr[c - 'a'];
         }
         return true;
     }
