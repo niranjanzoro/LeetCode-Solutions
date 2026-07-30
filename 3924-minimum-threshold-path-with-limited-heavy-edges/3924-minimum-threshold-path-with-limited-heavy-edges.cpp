@@ -2,22 +2,21 @@ class Solution {
 public:
     vector<int> dist;
     vector<vector<pair<int, int>>> adj;
-    void dijkstra(int thresh, int source) {
-        priority_queue<pair<int, int>, vector<pair<int, int>>,
-                       greater<pair<int, int>>>
-            pq;
-        pq.push({0, source});
+    void bfs01(int thresh, int source) {
+        deque<int> pq;
+        pq.push_back(source);
         dist[source] = 0;
         while (!pq.empty()) {
-            auto [di, node] = pq.top();
-            pq.pop();
-            if (dist[node] < di)
-                continue;
+            int node = pq.front();
+            pq.pop_front();
             for (auto [v, dis] : adj[node]) {
                 dis = dis > thresh ? 1 : 0;
                 if (dist[v] > dist[node] + dis) {
                     dist[v] = dist[node] + dis;
-                    pq.push({dist[v], v});
+                    if (dis)
+                        pq.push_back(v);
+                    else
+                        pq.push_front(v);
                 }
             }
         }
@@ -25,7 +24,7 @@ public:
     bool check(int threshold, int source, int target, int k) {
         dist.clear();
         dist.resize(adj.size(), INT_MAX);
-        dijkstra(threshold, source);
+        bfs01(threshold, source);
         return dist[target] != INT_MAX && dist[target] <= k;
     }
     int minimumThreshold(int n, vector<vector<int>>& edges, int source,
