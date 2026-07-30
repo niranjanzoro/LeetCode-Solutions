@@ -1,15 +1,7 @@
 class Solution {
 public:
     int minimumPushes(string word) {
-        vector<int> arr(26, false);
-        int cnt = 0;
-        for (auto& i : word) {
-            int n = i - 'a';
-            if (!arr[n]) {
-                cnt++;
-                arr[n] = true;
-            }
-        }
+        int cnt = word.length();
         int res = 0;
         int i = 1;
         cout << cnt;
