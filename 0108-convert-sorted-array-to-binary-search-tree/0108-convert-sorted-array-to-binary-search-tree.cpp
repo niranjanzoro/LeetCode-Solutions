@@ -17,8 +17,8 @@ public:
          return nullptr;
         int mid=i+(j-i)/2;
         TreeNode * root=new TreeNode(nums[mid]);
-        if(i==j)
-         return root;
+        // if(i==j)
+        //  return root;
         root->left=rec(nums,i,mid-1);
         root->right=rec(nums,mid+1,j);
         return root;
