@@ -110,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
@@ -211,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0590-n-ary-tree-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Binary Tree
@@ -306,6 +308,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3924-minimum-threshold-path-with-limited-heavy-edges/) | Hard |
 ## Bit Manipulation
@@ -336,4 +339,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 <!---LeetCode Topics End-->
