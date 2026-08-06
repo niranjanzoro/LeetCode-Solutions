@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3731-find-missing-elements](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
@@ -108,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0429-n-ary-tree-level-order-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
@@ -278,6 +280,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0063-unique-paths-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0498-diagonal-traverse](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0498-diagonal-traverse/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
