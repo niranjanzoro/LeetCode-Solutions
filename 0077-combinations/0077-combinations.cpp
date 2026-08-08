@@ -3,13 +3,13 @@ public:
     vector<vector<int>> res;
     int K, N;
     void rec(int i, vector<int>& temp) {
-        temp.push_back(i);
         if (temp.size() == K) {
             res.push_back(temp);
             return;
         }
-        for (int j = i+1; j <= N; j++) {
-            rec(j, temp);
+        for (int j = i; j <= N; j++) {
+            temp.push_back(j);
+            rec(j + 1, temp);
             temp.pop_back();
         }
     }
@@ -17,10 +17,7 @@ public:
         N = n;
         K = k;
         vector<int> temp;
-        for (int i = 1; i <= n; i++) {
-            rec(i, temp);
-            temp.pop_back();
-        }
+        rec(1, temp);
         return res;
     }
 };
