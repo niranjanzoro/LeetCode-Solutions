@@ -12,46 +12,24 @@
  */
 class Solution {
 public:
-    bool isCousins(TreeNode* root, int x, int y) {
-        queue<TreeNode*> q;
-        q.push(root);
-        bool checkx, checky;
-        TreeNode *parx, *pary;
-        while (!q.empty()) {
-            checkx = false, checky = false;
-            parx = nullptr, pary = nullptr;
-            int si = q.size();
-            while (si--) {
-                TreeNode* node = q.front();
-                q.pop();
-                if (node->left) {
-                    if (node->left->val == x) {
-                        checkx = true;
-                        parx = node;
-                    }
-                    if (node->left->val == y) {
-                        checky = true;
-                        pary = node;
-                    }
-                    q.push(node->left);
-                }
-                if (node->right) {
-                    if (node->right->val == x) {
-                        checkx = true;
-                        parx = node;
-                    }
-                    if (node->right->val == y) {
-                        checky = true;
-                        pary = node;
-                    }
-                    q.push(node->right);
-                }
-            }
-            if (checkx && checky && (parx != pary))
-                return true;
-            if (checkx || checky)
-                return false;
+    unordered_map<int,pair<int,int>>mp;
+    void dfs(TreeNode * root ,int depth,int par)
+    {
+        if(root)
+        {
+            mp[root->val]={par,depth};
+            dfs(root->left,depth+1,root->val);
+            dfs(root->right,depth+1,root->val);
         }
-        return false;
+    }
+    bool isCousins(TreeNode* root, int x, int y) {
+         dfs(root,0,-1);
+        if(mp.find(x)!=mp.end() && mp.find(y)!=mp.end())
+        {
+            auto [parx,depthx]= mp[x];
+            auto [pary,depthy]= mp[y];
+            return parx!=pary && depthx==depthy;
+        }
+         return false;
     }
 };
