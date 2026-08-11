@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0394-decode-string](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
+| [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
@@ -98,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
@@ -126,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0429-n-ary-tree-level-order-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -293,6 +296,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [2641-cousins-in-binary-tree-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2641-cousins-in-binary-tree-ii/) | Medium |
@@ -410,4 +414,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0127-word-ladder](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0127-word-ladder/) | Hard |
+| [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 <!---LeetCode Topics End-->
