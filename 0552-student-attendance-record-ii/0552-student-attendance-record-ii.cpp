@@ -4,7 +4,7 @@ public:
     int range,mod=1e9+7;
     int rec(int abs,int late,int i)
     {
-        if(i>=range)
+        if(i>range)
          return 1;
         if(dp[i][abs][late]!=-1)
           return dp[i][abs][late];
@@ -19,6 +19,6 @@ public:
     int checkRecord(int n) {
         memset(dp,-1,sizeof(dp));
         range=n;
-        return rec(0,0,0);
+        return rec(0,0,1);
     }
 };
