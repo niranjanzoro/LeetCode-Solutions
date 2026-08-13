@@ -4,17 +4,8 @@ class Solution {
 public:
     const int dx[4]={0,0,-1,1};
     const int dy[4]={-1,1,0,0};
-    bool valid(vi& res) {
-        int i = 1;
-        for (auto& j : res) {
-            for (auto& x : j) {
-                if (x != i && x != 0)
-                    return false;
-                i++;
-            }
-        }
-        return true;
-    }
+
+
     pi find(vi& res) {
         for (int i=0;i<2;i++) 
             for (int j=0;j<3;j++)
@@ -22,6 +13,8 @@ public:
                     return {i,j};
         return {};
     }
+
+
     int slidingPuzzle(vector<vector<int>>& board) {
         int step = 0;
         vi target={{1,2,3},{4,5,0}};
@@ -29,14 +22,17 @@ public:
         q.push(board);
         set<vi> visstate;
         visstate.insert(board);
+
         while (!q.empty()) {
             int si = q.size();
+
             while (si--) {
                 vi res = q.front();
                 q.pop();
-                if (valid(res))
+                if (res==target)
                     return step;
                 auto [zero_i,zero_j] =find(res);
+
                 for(int i=0;i<4;i++)
                 {
                     int nx=zero_i+dx[i];
