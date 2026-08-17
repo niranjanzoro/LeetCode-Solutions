@@ -113,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
+| [0994-rotting-oranges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
@@ -149,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [0994-rotting-oranges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
@@ -378,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0741-cherry-pickup](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0741-cherry-pickup/) | Hard |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
+| [0994-rotting-oranges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
