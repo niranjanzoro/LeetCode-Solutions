@@ -2,32 +2,32 @@ class Solution {
 public:
     class Trie {
     public:
-        Trie* child[26];
         string word;
+        Trie* child[26];
         Trie() {
             word = "";
             for (int i = 0; i < 26; i++)
                 child[i] = nullptr;
         }
     };
-    Trie* root = new Trie();
     vector<string> res;
+    Trie* root = new Trie();
     const int dx[4] = {0, 0, 1, -1};
     const int dy[4] = {1, -1, 0, 0};
     int n, m;
-    void insert(string& word) {
-        Trie* ptr = root;
-        for (auto& i : word) {
-            int id = i - 'a';
-            if (!ptr->child[id])
-                ptr->child[id] = new Trie();
-            ptr = ptr->child[id];
-        }
-        ptr->word = word;
-    }
     bool valid(int x, int y) { return x >= 0 && x < n && y >= 0 && y < m; }
-    void dfs(int i, int j, vector<vector<char>>& board, Trie* root) {
-        char c = board[i][j];
+    void insert(string& word) {
+        Trie* r = root;
+        for (auto c : word) {
+            int id = c - 'a';
+            if (!r->child[id])
+                r->child[id] = new Trie();
+            r = r->child[id];
+        }
+        r->word = word;
+    }
+    void dfs(vector<vector<char>>& grid, int i, int j, Trie* root) {
+        char c = grid[i][j];
         int id = c - 'a';
         if (!root->child[id])
             return;
@@ -36,15 +36,16 @@ public:
             res.push_back(root->word);
             root->word = "";
         }
-        board[i][j] = '#';
+        grid[i][j] = '#';
         for (int k = 0; k < 4; k++) {
             int nx = i + dx[k];
             int ny = j + dy[k];
-            if (valid(nx, ny) && board[nx][ny] != '#')
-                dfs(nx, ny, board, root);
+            if (valid(nx, ny) && grid[nx][ny] != '#')
+                dfs(grid, nx, ny, root);
         }
-        board[i][j] = c;
+        grid[i][j] = c;
     }
+
     vector<string> findWords(vector<vector<char>>& board,
                              vector<string>& words) {
         n = board.size();
@@ -53,7 +54,7 @@ public:
             insert(wrd);
         for (int i = 0; i < n; i++)
             for (int j = 0; j < m; j++)
-                dfs(i, j, board, root);
+                dfs(board, i, j, root);
         return res;
     }
 };
