@@ -15,7 +15,7 @@ public:
                     vis[i][j] = 1;
                     q.push({i, j});
                 }
-        int step = 0;
+        int step = -1;
         while (!q.empty()) {
             int si = q.size();
             while (si--) {
@@ -32,7 +32,6 @@ public:
             }
             step++;
         }
-        step--;
         return step == 0 ? -1 : step;
     }
 };
