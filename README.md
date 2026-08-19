@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
@@ -221,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2583-kth-largest-sum-in-a-binary-tree/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3319-k-th-largest-perfect-subtree-size-in-binary-tree/) | Medium |
@@ -464,6 +468,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -559,4 +564,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2045-second-minimum-time-to-reach-destination/) | Hard |
+## Meet in the Middle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 <!---LeetCode Topics End-->
