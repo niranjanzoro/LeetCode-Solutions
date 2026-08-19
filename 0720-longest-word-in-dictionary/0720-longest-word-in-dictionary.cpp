@@ -6,8 +6,8 @@ public:
         bool end;
         Trie() {
             end = false;
-            for(int i=0;i<26;i++)
-             child[i]=nullptr;
+            for (int i = 0; i < 26; i++)
+                child[i] = nullptr;
         }
     };
     Trie* root = new Trie();
@@ -21,17 +21,15 @@ public:
         }
         r->end = true;
     }
-    string res="";
-    void search(Trie* r, string &temp) {
+    string res = "";
+    void search(Trie* r, string& temp) {
         for (int i = 0; i < 26; i++) {
-            if(r->child[i]&& r->child[i]->end)
-            {
-                int n=temp.length();
-                temp+=(i+'a');
-                if(res.length()<temp.length())
-                 res=temp;
-                search(r->child[i],temp);
-                temp.resize(n);
+            if (r->child[i] && r->child[i]->end) {
+                temp += (i + 'a');
+                if (res.length() < temp.length())
+                    res = temp;
+                search(r->child[i], temp);
+                temp.pop_back();
             }
         }
     }
