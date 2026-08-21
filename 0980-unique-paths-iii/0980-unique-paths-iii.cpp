@@ -13,13 +13,10 @@ public:
             return 0;
         mask = mask | (1 << id);
         long long key = ((long long)mask << 5) | id;
+        if (i == end.first && j == end.second)
+            return mask == (1 << n * m) - 1;
         if (mp.count(key))
             return mp[key];
-        if (i == end.first && j == end.second) {
-            if (mask == (1 << n * m) - 1)
-                return 1;
-            return 0;
-        }
         int ans = 0;
         for (int x = 0; x < 4; x++) {
             int nx = i + dx[x];
