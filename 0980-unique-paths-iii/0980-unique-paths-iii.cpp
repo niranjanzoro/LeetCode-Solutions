@@ -3,6 +3,7 @@ public:
     pair<int, int> start;
     pair<int, int> end;
     int n, m;
+    unordered_map<long long, int> mp;
     const int dx[4] = {-1, 1, 0, 0};
     const int dy[4] = {0, 0, -1, 1};
     bool valid(int i, int j) { return i >= 0 && i < n && j >= 0 && j < m; }
@@ -11,6 +12,9 @@ public:
         if (mask & (1 << id))
             return 0;
         mask = mask | (1 << id);
+        long long key = ((long long)mask << 5) | id;
+        if (mp.count(key))
+            return mp[key];
         if (i == end.first && j == end.second) {
             if (mask == (1 << n * m) - 1)
                 return 1;
@@ -23,7 +27,7 @@ public:
             if (valid(nx, ny) && grid[nx][ny] != -1)
                 ans += rec(nx, ny, grid, mask);
         }
-        return ans;
+        return mp[key] = ans;
     }
     int uniquePathsIII(vector<vector<int>>& grid) {
         n = grid.size();
