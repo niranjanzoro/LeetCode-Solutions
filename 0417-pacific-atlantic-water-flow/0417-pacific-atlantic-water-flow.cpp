@@ -7,17 +7,18 @@ public:
     void bfs(queue<pair<int, int>>& q, vector<vector<bool>>& vis,
              vector<vector<int>>& water) {
         while (!q.empty()) {
-                auto [x, y] = q.front();
-                q.pop();
-                for (int i = 0; i < 4; i++) {
-                    int tx = x + dx[i];
-                    int ty = y + dy[i];
-                    if (valid(tx, ty) && !vis[tx][ty] && water[tx][ty] >= water[x][y]) {
-                        vis[tx][ty] = true;
-                        q.push({tx, ty});
-                    }
+            auto [x, y] = q.front();
+            q.pop();
+            for (int i = 0; i < 4; i++) {
+                int tx = x + dx[i];
+                int ty = y + dy[i];
+                if (valid(tx, ty) && !vis[tx][ty] &&
+                    water[tx][ty] >= water[x][y]) {
+                    vis[tx][ty] = true;
+                    q.push({tx, ty});
                 }
             }
+        }
     }
     vector<vector<int>> pacificAtlantic(vector<vector<int>>& heights) {
         n = heights.size();
