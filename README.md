@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0044-wildcard-matching](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0071-simplify-path](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0071-simplify-path/) | Medium |
+| [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0097-interleaving-string](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0097-interleaving-string/) | Medium |
 | [0127-word-ladder](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0127-word-ladder/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0063-unique-paths-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0063-unique-paths-ii/) | Medium |
+| [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -164,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0077-combinations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0077-combinations/) | Medium |
+| [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0212-word-search-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
@@ -324,6 +327,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0110-balanced-binary-tree/) | Easy |
@@ -446,6 +450,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0063-unique-paths-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0063-unique-paths-ii/) | Medium |
+| [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
