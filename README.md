@@ -152,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -510,6 +511,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -619,4 +621,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 <!---LeetCode Topics End-->
