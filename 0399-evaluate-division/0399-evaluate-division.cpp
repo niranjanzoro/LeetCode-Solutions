@@ -1,6 +1,7 @@
 class Solution {
-private:
-    double dfs(const string& src,const  string& dest, unordered_set<string>& vis) {
+
+public:
+    double dfs(string src, string dest, unordered_set<string>& vis) {
         if (mp.find(src) == mp.end() || mp.find(dest) == mp.end())
             return -1.0;
         if (src == dest)
@@ -16,7 +17,6 @@ private:
         return -1.0;
     }
 
-public:
     unordered_map<string, unordered_map<string, double>> mp;
     vector<double> calcEquation(vector<vector<string>>& equations,
                                 vector<double>& values,
