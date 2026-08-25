@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
+| [3718-smallest-missing-multiple-of-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
@@ -424,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2641-cousins-in-binary-tree-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2641-cousins-in-binary-tree-ii/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3718-smallest-missing-multiple-of-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
