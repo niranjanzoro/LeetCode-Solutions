@@ -70,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
+| [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
 ## Greedy
@@ -165,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 | [3718-smallest-missing-multiple-of-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
@@ -488,6 +490,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1765-map-of-highest-peak](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
+| [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
