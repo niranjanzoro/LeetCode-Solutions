@@ -149,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
@@ -267,6 +268,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
@@ -428,6 +430,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0815-bus-routes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0815-bus-routes/) | Hard |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [2641-cousins-in-binary-tree-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2641-cousins-in-binary-tree-ii/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -447,6 +450,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Binary Search Tree
@@ -672,4 +676,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
