@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0010-regular-expression-matching](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0010-regular-expression-matching/) | Hard |
 | [0044-wildcard-matching](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0060-permutation-sequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0060-permutation-sequence/) | Hard |
+| [0231-power-of-two](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0394-decode-string](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 ## Two Pointers
@@ -250,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0069-sqrtx/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0231-power-of-two](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
@@ -540,6 +542,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0231-power-of-two](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
