@@ -274,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0507-perfect-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
+| [0829-consecutive-numbers-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
@@ -527,6 +528,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0829-consecutive-numbers-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Doubly-Linked List
