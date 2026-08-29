@@ -255,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
 | [0704-binary-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3924-minimum-threshold-path-with-limited-heavy-edges/) | Hard |
@@ -273,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0507-perfect-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
+| [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -754,4 +756,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 <!---LeetCode Topics End-->
