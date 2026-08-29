@@ -270,6 +270,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0365-water-and-jug-problem](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0372-super-pow](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0372-super-pow/) | Medium |
+| [0507-perfect-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
