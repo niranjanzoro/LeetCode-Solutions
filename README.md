@@ -84,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 ## Recursion
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2425-bitwise-xor-of-all-pairings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
@@ -301,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2583-kth-largest-sum-in-a-binary-tree/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3319-k-th-largest-perfect-subtree-size-in-binary-tree/) | Medium |
@@ -314,6 +317,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -566,6 +570,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2045-second-minimum-time-to-reach-destination/) | Hard |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 | [2608-shortest-cycle-in-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2608-shortest-cycle-in-a-graph/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
