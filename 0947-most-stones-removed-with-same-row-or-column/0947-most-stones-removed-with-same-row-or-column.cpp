@@ -1,56 +1,57 @@
 class Solution {
 public:
-    int removeStones(vector<vector<int>>& stones) {
-        sort(stones.begin(),stones.end());
-        int res=0;
-        set<vector<int>>vis;
-        for(int i=0;i<stones.size();i++)
-        {
-            if(!vis.count(stones[i]))
-            {
-                int cnt=0;
-                vis.insert(stones[i]);
-                bool flag=true;
-                set<vector<int>>temp;
-                temp.insert(stones[i]);
-                while(flag)
-                {
-                    cnt=0;
-                    flag=false;
-                    set<vector<int>>tempvis;
-                    for(auto x:temp){
-                    for(int j=i+1;j<stones.size();j++)
-                    {
-                        if(x[0]<stones[j][0])
-                         break;
-                        if(!vis.count(stones[j])&&x[0]==stones[j][0])
-                        {
-                            vis.insert(stones[j]);
-                            temp.insert(stones[j]);
-                            tempvis.insert(stones[j]);
-                            cnt++;
-                            flag=true;
-                        }
-                    }
-                    }
-                    for(auto x:temp){
-                    for(int j=i+1;j<stones.size();j++)
-                    {
-                        if(!vis.count(stones[j])&&x[1]==stones[j][1])
-                        {
-                            vis.insert(stones[j]);
-                            tempvis.insert(stones[j]);
-                            temp.insert(stones[j]);
-                            cnt++;
-                            flag=true;
-                        }
-                    }
-                    }
-                    temp=tempvis;
-                    res+=cnt;
+    class DSU {
+    public:
+        vector<int> rank, par;
+        DSU(int n) {
+            rank.resize(n, 0);
+            par.resize(n, 1);
+            for (int i = 0; i < n; i++)
+                par[i] = i;
+        }
+        int find(int x) {
+            if (par[x] == x)
+                return x;
+            return par[x] = find(par[x]);
+        }
+        void merge(int a, int b) {
+            int fa = find(a), fb = find(b);
+            if (fa != fb) {
+                if (rank[fa] < rank[fb]) {
+                    par[fa] = fb;
+                    rank[fa] = 0;
+                    rank[fb]++;
+                } else if (rank[fa] > rank[fb]) {
+                    par[fb] = fa;
+                    rank[fa]++;
+                    rank[fb] = 0;
+                } else {
+                    par[fb] = fa;
+                    rank[fa]++;
+                    rank[fb] = 0;
                 }
             }
         }
-        return res;
+    };
+    int removeStones(vector<vector<int>>& stones) {
+        int maxrow = -1, maxcol = -1;
+        int res = 0;
+        for (auto i : stones) {
+            maxrow = max(maxrow, i[0]);
+            maxcol = max(maxcol, i[1]);
+        }
+        DSU* obj = new DSU(maxrow + maxcol + 2);
+        unordered_set<int>used;
+        for (auto& i : stones) {
+            int row = i[0];
+            int col = i[1] + maxrow + 1;
+            obj->merge(row, col);
+            used.insert(row);
+            used.insert(col);
+        }
+        for (auto& i : used)
+            if (obj->find(i) == i)
+                res++;
+        return stones.size() - res;
     }
 };
