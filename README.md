@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0498-diagonal-traverse](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0498-diagonal-traverse/) | Medium |
+| [0525-contiguous-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -465,6 +466,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [0525-contiguous-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
@@ -670,6 +672,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0525-contiguous-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [1310-xor-queries-of-a-subarray](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 ## Memoization
