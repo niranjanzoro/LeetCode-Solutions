@@ -27,7 +27,7 @@ public:
     long long findKthSmallest(vector<int>& coins, int k) {
         n = coins.size();
         long long i = 1,
-                  j = 1ll * k * (*max_element(coins.begin(), coins.end()));
+                  j = 1ll * k * (*min_element(coins.begin(), coins.end()));
         while (i <= j) {
             long long mid = i + (j - i) / 2;
             if (check(mid, k, coins))
