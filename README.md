@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
+| [2560-house-robber-iv](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2560-house-robber-iv/) | Medium |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
@@ -86,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
+| [2560-house-robber-iv](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2560-house-robber-iv/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 ## Recursion
@@ -188,6 +190,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
+| [2560-house-robber-iv](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2560-house-robber-iv/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
@@ -271,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
+| [2560-house-robber-iv](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2560-house-robber-iv/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3924-minimum-threshold-path-with-limited-heavy-edges/) | Hard |
 ## Math
