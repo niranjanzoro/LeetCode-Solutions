@@ -179,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
@@ -267,6 +268,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3924-minimum-threshold-path-with-limited-heavy-edges/) | Hard |
 ## Math
@@ -751,6 +753,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -811,4 +814,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
 <!---LeetCode Topics End-->
