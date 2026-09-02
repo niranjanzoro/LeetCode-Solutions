@@ -21,7 +21,7 @@ public:
         }
         opp = 0;
         vals = nums[i];
-        while ( vals <= 5000) {
+        while ( vals <= sum) {
             int rr = rec(i + 1, sum - vals, nums);
             if (rr != 1e9)
                 ans = min(ans, rr + opp);
@@ -32,7 +32,7 @@ public:
     }
     int minOperations(vector<int>& nums, int sum) {
         n = nums.size();
-        dp.resize(n+1, vector<int>(5001 + 1, -1));
+        dp.resize(n+1, vector<int>(sum + 1, -1));
         int ans = rec(0, sum, nums);
         return ans == 1e9 ? -1 : ans;
     }
