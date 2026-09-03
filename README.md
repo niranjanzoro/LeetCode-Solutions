@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
+| [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -84,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0044-wildcard-matching](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
+| [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
@@ -106,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0018-4sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
+| [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0962-maximum-width-ramp](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0962-maximum-width-ramp/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
@@ -485,6 +488,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
+| [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0815-bus-routes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0815-bus-routes/) | Hard |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
