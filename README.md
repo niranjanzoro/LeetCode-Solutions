@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0018-4sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0295-find-median-from-data-stream](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
@@ -314,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0018-4sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
+| [0295-find-median-from-data-stream](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0406-queue-reconstruction-by-height](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -336,6 +338,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -581,6 +584,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0173-binary-search-tree-iterator](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0295-find-median-from-data-stream](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -839,4 +843,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 <!---LeetCode Topics End-->
