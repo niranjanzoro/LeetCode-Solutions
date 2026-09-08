@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
+| [0771-jewels-and-stones](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -504,6 +505,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
+| [0771-jewels-and-stones](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0815-bus-routes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0815-bus-routes/) | Hard |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
