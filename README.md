@@ -320,6 +320,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3536-maximum-product-of-two-digits](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3782-last-remaining-integer-after-alternating-deletion-operations/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
+| [3870-count-commas-in-range](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3870-count-commas-in-range/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
