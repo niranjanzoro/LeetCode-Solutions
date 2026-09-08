@@ -1,65 +1,63 @@
 class LRUCache {
 public:
-    class List {
+    class Node {
     public:
-        List *prev, *next;
-        int val, key;
-        List(int x, int k) {
+        Node *prev, *next;
+        int val,key;
+        Node(int key,int val) {
             this->prev = this->next = nullptr;
-            this->val = x;
-            this->key = k;
+            this->val = val;
+            this->key=key;
         }
     };
-    int si;
-    List* head;
-    List* tail;
-    void insertfront(List* node) {
-        head->next->prev = node;
-        node->next = head->next;
-        node->prev = head;
-        head->next = node;
+    Node *head, *tail;
+    int size;
+    unordered_map<int, Node*> mp;
+    void insertfront(Node* n) {
+        head->next->prev = n;
+        n->next = head->next;
+        n->prev = head;
+        head->next = n;
     }
-    void remove(List* node) {
-        node->next->prev = node->prev;
-        node->prev->next = node->next;
+    void remove(Node* n) {
+        n->next->prev = n->prev;
+        n->prev->next = n->next;
     }
-    unordered_map<int, List*> mp;
     LRUCache(int capacity) {
-        si = capacity;
-        head = new List(-1, -1);
-        tail = new List(-1, -1);
+        size = capacity;
+        head = new Node(-1,-1);
+        tail = new Node(-1,-1);
         head->next = tail;
         tail->prev = head;
     }
 
     int get(int key) {
         if (mp.count(key)) {
-            List* node = mp[key];
-            remove(node);
-            insertfront(node);
-            return node->val;
+            Node* n = mp[key];
+            remove(n);
+            insertfront(n);
+            return n->val;
         }
         return -1;
     }
 
     void put(int key, int value) {
         if (mp.count(key)) {
-            List* node = mp[key];
-            node->val=value;
-            remove(node);
-            insertfront(node);
+            Node* n = mp[key];
+            n->val = value;
+            remove(n);
+            insertfront(n);
             return ;
         }
-        if (mp.size() == si) {
-            List* node = tail->prev;
-            remove(node);
-            mp.erase(node->key);
-            delete node;
+        if (mp.size() == size) {
+            Node* n = tail->prev;
+            remove(n);
+            mp.erase(n->key);
+            delete (n);
         }
-        List* node = new List(value, key);
-        mp[key] = node;
+        Node* node = new Node(key,value);
         insertfront(node);
-        return;
+        mp[key] = node;
     }
 };
 
