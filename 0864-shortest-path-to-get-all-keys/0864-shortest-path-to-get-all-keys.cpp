@@ -41,8 +41,7 @@ public:
                 else if (islower(grid[nx][ny])) {
                     int newkeys = keys | (1 << (grid[nx][ny] - 'a'));
                     q.push({nx, ny, newkeys, cnt + 1});
-                } else if (isupper(grid[nx][ny]) &&
-                           (keys & (1 << (grid[nx][ny] - 'A'))))
+                } else if (keys & (1 << (grid[nx][ny] - 'A')))
                     q.push({nx, ny, keys, cnt + 1});
             }
         }
