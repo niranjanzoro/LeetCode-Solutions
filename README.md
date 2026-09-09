@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0752-open-the-lock](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0771-jewels-and-stones](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
@@ -175,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0875-koko-eating-bananas](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0962-maximum-width-ramp](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0962-maximum-width-ramp/) | Medium |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
@@ -670,6 +673,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [1310-xor-queries-of-a-subarray](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
@@ -809,10 +813,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 ## Hamiltonian Path
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 ## Brainteaser
 | Problem Name | Difficulty |
