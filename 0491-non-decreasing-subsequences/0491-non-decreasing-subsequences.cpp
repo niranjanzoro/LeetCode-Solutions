@@ -1,23 +1,24 @@
 class Solution {
 public:
-    vector<vector<int>> findSubsequences(vector<int>& nums) {
-        vector<vector<int>> result;
-        set<vector<int>> res;
-        vector<int> ans;
-        int n = nums.size();
-        int tot = 1 << n;
-        for (int i = 0; i < tot; i++) {
-            ans.clear();
-            for (int j = 0; j < n; j++) {
-                if (i & (1 << j)) {
-                    if (ans.empty() || ans.back() <= nums[j])
-                        ans.push_back(nums[j]);
-                    if (ans.size() > 1)
-                        res.insert(ans);
-                }
-            }
+    vector<vector<int>> result;
+    void backtrack(vector<int>& nums, int st, vector<int>& curr) {
+        if (curr.size() > 1)
+            result.push_back(curr);
+        unordered_set<int> cnt;
+        for (int i = st; i < nums.size(); i++) {
+            if (cnt.count(nums[i]))
+                continue;
+            if (!curr.empty() && curr.back() > nums[i])
+                continue;
+            cnt.insert(nums[i]);
+            curr.push_back(nums[i]);
+            backtrack(nums, i+1, curr);
+            curr.pop_back();
         }
-        result.insert(result.end(), res.begin(), res.end());
+    }
+    vector<vector<int>> findSubsequences(vector<int>& nums) {
+        vector<int> ans;
+        backtrack(nums, 0, ans);
         return result;
     }
 };
