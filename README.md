@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
@@ -183,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0994-rotting-oranges](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1035-uncrossed-lines](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
@@ -232,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -323,6 +326,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0829-consecutive-numbers-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0858-mirror-reflection](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -526,6 +530,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
@@ -679,6 +684,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0864-shortest-path-to-get-all-keys](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1310-xor-queries-of-a-subarray](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
@@ -819,6 +825,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
+| [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 ## Hamiltonian Path
 | Problem Name | Difficulty |
