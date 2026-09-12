@@ -61,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0403-frog-jump](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0403-frog-jump/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0486-predict-the-winner](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
@@ -158,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0417-pacific-atlantic-water-flow](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0463-island-perimeter](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0486-predict-the-winner](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
@@ -235,6 +237,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0077-combinations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0077-combinations/) | Medium |
 | [0079-word-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0212-word-search-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0212-word-search-ii/) | Hard |
+| [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
@@ -686,6 +689,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0371-sum-of-two-integers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
@@ -830,6 +834,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
