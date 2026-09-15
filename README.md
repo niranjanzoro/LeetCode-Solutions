@@ -133,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0962-maximum-width-ramp](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0962-maximum-width-ramp/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
+| [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -231,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
+| [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3254-find-the-power-of-k-size-subarrays-i/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
@@ -630,6 +632,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
+| [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
 ## Enumeration
