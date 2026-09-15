@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0552-student-attendance-record-ii/) | Hard |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0741-cherry-pickup](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0741-cherry-pickup/) | Hard |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
@@ -172,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0704-binary-search](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0720-longest-word-in-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0721-accounts-merge](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
@@ -240,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
@@ -691,6 +694,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
@@ -780,6 +784,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
@@ -835,6 +840,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
