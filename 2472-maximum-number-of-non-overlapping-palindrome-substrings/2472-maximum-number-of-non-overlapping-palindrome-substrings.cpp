@@ -1,31 +1,36 @@
 class Solution {
 public:
+    vector<int> dp;
+    vector<vector<int>> mem;
+    string arr;
+    bool check(int i, int j) {
+        if (mem[i][j] != -1)
+            return mem[i][j];
+        if (i == j)
+            return mem[i][j] = true;
+        if (i + 1 == j)
+            return mem[i][j] = arr[i] == arr[j];
+        if (arr[i] != arr[j])
+            return mem[i][j] = false;
+        return mem[i][j] = check(i + 1, j - 1);
+    };
+    int rec(int n, int k) {
+        if (n < 0)
+            return 0;
+        if (dp[n] != -1)
+            return dp[n];
+        int ans = rec(n - 1, k);
+        for (int i = n - k + 1; i >= 0; i--) {
+            if (check(i, n))
+                ans = max(ans, 1 + rec(i - 1, k));
+        }
+        return dp[n] = ans;
+    }
     int maxPalindromes(string s, int k) {
+        arr = s;
         int n = s.length();
-        vector<vector<bool>> dp(n, vector<bool>(n, false));
-        for (int len = 1; len <= n; len++) {
-            for (int i = 0, j = i + len - 1; j < n; j++, i++) {
-                if (len == 1)
-                    dp[i][j] = true;
-                else if (len == 2)
-                    dp[i][j] = s[i] == s[j];
-                else
-                    dp[i][j] = s[i] == s[j] && dp[i + 1][j - 1];
-            }
-        }
-        vector<int> res(n, 0);
-        for (int i = 0; i < n; i++) {
-            if (i > 0)
-                res[i] = res[i - 1];
-            for (int j = 0; j <= i - k + 1; j++) {
-                if (dp[j][i]) {
-                    if (j == 0)
-                        res[i] = max(res[i], 1);
-                    if (j != 0)
-                        res[i] = max(res[i], res[j - 1] + 1);
-                }
-            }
-        }
-        return res[n - 1];
+        mem.assign(n, vector<int>(n, -1));
+        dp.assign(n, -1);
+        return rec(n - 1, k);
     }
 };
