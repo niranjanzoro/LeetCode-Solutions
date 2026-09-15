@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -104,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
@@ -132,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0962-maximum-width-ramp](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0962-maximum-width-ramp/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i/) | Medium |
 ## Array
@@ -876,6 +879,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
