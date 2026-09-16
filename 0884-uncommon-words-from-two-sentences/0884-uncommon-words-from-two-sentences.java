@@ -12,10 +12,6 @@ class Solution {
             if (entry.getValue() == 1)
                 li.add(entry.getKey());
         }
-        int n = li.size();
-        String[] res = new String[n];
-        for (int i = 0; i < n; i++)
-            res[i] = li.get(i);
-        return res;
+        return li.toArray(new String[0]);
     }
 }
