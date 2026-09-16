@@ -2,7 +2,7 @@ class Solution {
     public int minMovesToMakePalindrome(String st) {
         char[] s = st.toCharArray();
         int i = 0;
-        int j = st.length() - 1;
+        int j = s.length-1;
         int ans = 0;
         while (i < j) {
             int k = j;
