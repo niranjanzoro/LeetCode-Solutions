@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0990-satisfiability-of-equality-equations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1463-cherry-pickup-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -216,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1162-as-far-from-land-as-possible](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1310-xor-queries-of-a-subarray](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
@@ -268,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -572,6 +576,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
@@ -605,6 +610,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0884-uncommon-words-from-two-sentences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1122-relative-sort-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -732,6 +738,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0980-unique-paths-iii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1310-xor-queries-of-a-subarray](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
@@ -881,6 +888,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0847-shortest-path-visiting-all-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0943-find-the-shortest-superstring](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0943-find-the-shortest-superstring/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 ## Hamiltonian Path
