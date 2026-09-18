@@ -17,31 +17,30 @@ public:
         }
     }
     bool splitArraySameAverage(vector<int>& nums) {
+        long long sum = accumulate(nums.begin(), nums.end(), 0ll);
         int n = nums.size();
-        long long tot = accumulate(nums.begin(), nums.end(), 0LL);
         vector<int> arr1(nums.begin(), nums.begin() + n / 2);
         vector<int> arr2(nums.begin() + n / 2, nums.end());
+        int n1 = arr1.size();
+        int n2 = arr2.size();
         subset(arr1, left);
         subset(arr2, right);
-        for (auto& i : right) {
-            sort(i.second.begin(), i.second.end());
-        }
-        for (int i = 1; i <= n / 2; i++) {
-            if ((tot * i) % n != 0)
+        for (auto& j : right)
+            sort(j.second.begin(), j.second.end());
+        for (int len = 1; len <= n / 2; len++) {
+            if (sum * len % n != 0)
                 continue;
-            long long target = ((i * tot) / n);
-            for (int j = 0; j <= arr1.size(); j++) {
-                int need = i - j;
-                if (need < 0 || need > arr2.size())
+            long long target = sum * len / n;
+            for (int i = 0; i <= n1; i++) {
+                int need = len - i;
+                if (need < 0 || need > n2)
                     continue;
-                if (!left.count(j) || !right.count(need))
+                if (!left.count(i) || !right.count(need))
                     continue;
-
-                for (auto k : left[j]) {
-                    long long tar = target - k;
+                for (auto k : left[i]) {
+                    long tar = target - k;
                     auto mp = lower_bound(right[need].begin(),
                                           right[need].end(), tar);
-
                     if (mp != right[need].end() && *mp == tar)
                         return true;
                 }
