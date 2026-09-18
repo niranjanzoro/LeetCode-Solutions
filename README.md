@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0763-partition-labels](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
@@ -393,6 +395,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1235-maximum-profit-in-job-scheduling](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2285-maximum-total-importance-of-roads](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
@@ -579,6 +582,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1255-maximum-score-words-formed-by-letters](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
