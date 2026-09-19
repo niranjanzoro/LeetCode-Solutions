@@ -372,6 +372,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0858-mirror-reflection](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [0878-nth-magical-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [0996-number-of-squareful-arrays](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0996-number-of-squareful-arrays/) | Hard |
+| [1401-circle-and-rectangle-overlapping](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -981,6 +982,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0858-mirror-reflection](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
+| [1401-circle-and-rectangle-overlapping](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Bipartite Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
