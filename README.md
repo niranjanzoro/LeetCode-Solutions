@@ -262,6 +262,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3905-multi-source-flood-fill](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3905-multi-source-flood-fill/) | Medium |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -604,6 +605,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3731-find-missing-elements](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
