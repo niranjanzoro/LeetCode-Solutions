@@ -106,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3122-minimum-number-of-operations-to-satisfy-conditions/) | Medium |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3250-find-the-count-of-monotonic-pairs-i/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
+| [4050-minimum-days-to-score-exactly-n-points](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4050-minimum-days-to-score-exactly-n-points/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -386,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3782-last-remaining-integer-after-alternating-deletion-operations/) | Hard |
 | [3850-count-sequences-to-k](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3850-count-sequences-to-k/) | Hard |
 | [3870-count-commas-in-range](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/3870-count-commas-in-range/) | Easy |
+| [4050-minimum-days-to-score-exactly-n-points](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/4050-minimum-days-to-score-exactly-n-points/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
