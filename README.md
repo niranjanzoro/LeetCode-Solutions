@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0394-decode-string](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0399-evaluate-division](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0399-evaluate-division/) | Medium |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -369,6 +370,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0365-water-and-jug-problem](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0372-super-pow](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0372-super-pow/) | Medium |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0464-can-i-win](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0464-can-i-win/) | Medium |
 | [0486-predict-the-winner](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0507-perfect-number](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
@@ -749,6 +751,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0318-maximum-product-of-word-lengths](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0464-can-i-win](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0464-can-i-win/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
