@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0394-decode-string](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0399-evaluate-division](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0606-construct-string-from-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -476,6 +477,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0450-delete-node-in-a-bst](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0606-construct-string-from-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -514,6 +516,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0606-construct-string-from-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0684-redundant-connection](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
@@ -552,6 +555,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
+| [0606-construct-string-from-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0623-add-one-row-to-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
