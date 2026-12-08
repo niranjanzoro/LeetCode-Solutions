@@ -14,22 +14,10 @@ class Solution {
 public:
     vector<vector<string>> res;
     int h, c;
-    void height(TreeNode* root) {
-        h = 0;
-        queue<TreeNode*> q;
-        q.push(root);
-        while (!q.empty()) {
-            h++;
-            int si = q.size();
-            while (si--) {
-                TreeNode* temp = q.front();
-                q.pop();
-                if (temp->left)
-                    q.push(temp->left);
-                if (temp->right)
-                    q.push(temp->right);
-            }
-        }
+    int height(TreeNode* r) {
+       if(!r)
+         return 0;
+        return max(height(r->left),height(r->right))+1;
     }
     void preorder(TreeNode* r, int row, int i, int j) {
         if (r) {
@@ -40,7 +28,7 @@ public:
         }
     }
     vector<vector<string>> printTree(TreeNode* root) {
-        height(root);
+        h=height(root);
         c = (1 << h) - 1;
         res.resize(h, vector<string>(c, ""));
         preorder(root, 0, 0, c);
