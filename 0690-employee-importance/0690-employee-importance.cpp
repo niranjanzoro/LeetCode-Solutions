@@ -12,16 +12,15 @@ class Solution {
 public:
     int sum = 0;
     unordered_map<int, Employee*> mp;
-    void preorder(int id) {
+    void dfs(int id) {
         sum += mp[id]->importance;
         for (auto &j : mp[id]->subordinates)
-            preorder(j);
+            dfs(j);
     }
     int getImportance(vector<Employee*> emp, int id) {
-        for (auto i : emp) {
+        for (auto i : emp) 
             mp[i->id] = i;
-        }
-        preorder(id);
+        dfs(id);
         return sum;
     }
 };
