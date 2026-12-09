@@ -12,54 +12,21 @@
  */
 class Solution {
 public:
-    int maxdepth = 0;
-    int height(TreeNode* r) {
-        if (!r)
-            return 0;
-        return max(height(r->left), height(r->right)) + 1;
-    }
-    unordered_set<TreeNode*> mp;
-    void level(TreeNode* root) {
-        if (root == NULL)
-            return;
-        queue<TreeNode*> q;
-        q.push(root);
-        while (!q.empty()) {
-            int s = q.size();
-            maxdepth--;
-            for (int i = 0; i < s; i++) {
-                TreeNode* temp = q.front();
-                q.pop();
-                if (maxdepth == 0)
-                    mp.insert(temp);
-                if (temp->left != NULL) {
-                    q.push(temp->left);
-                }
-                if (temp->right != NULL)
-                    q.push(temp->right);
-            }
-        }
-    }
-    int total;
-    TreeNode* res = NULL;
-    int postorder(TreeNode* r) {
+    TreeNode* postorder(TreeNode* r, int& depth) {
         if (r) {
-            int l = postorder(r->left);
-            int rr = postorder(r->right);
-            int cnt = l + rr + mp.count(r);
-            if (cnt == total && res == NULL)
-                res = r;
-            return cnt;
+            int l = 0;
+            TreeNode* lft = postorder(r->left, l);
+            int rr = 0;
+            TreeNode* rht = postorder(r->right, rr);
+            depth = max(l, rr) + 1;
+            if (l == rr)
+                return r;
+            return l > rr ? lft : rht;
         }
         return 0;
     }
     TreeNode* subtreeWithAllDeepest(TreeNode* root) {
-        maxdepth = height(root);
-        level(root);
-        if (mp.size() == 1)
-            return *mp.begin();
-        total = mp.size();
-        postorder(root);
-        return res;
+        int depth = 0;
+        return postorder(root,depth);
     }
 };
