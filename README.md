@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0552-student-attendance-record-ii/) | Hard |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0647-palindromic-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
@@ -197,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0540-single-element-in-a-sorted-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0542-01-matrix](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0542-01-matrix/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0690-employee-importance](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0690-employee-importance/) | Medium |
@@ -281,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
@@ -788,6 +791,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0464-can-i-win](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0464-can-i-win/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0805-split-array-with-same-average](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0805-split-array-with-same-average/) | Hard |
@@ -886,6 +890,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0397-integer-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0397-integer-replacement/) | Medium |
 | [0464-can-i-win](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0464-can-i-win/) | Medium |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0773-sliding-puzzle](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0773-sliding-puzzle/) | Hard |
@@ -946,6 +951,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0464-can-i-win](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0464-can-i-win/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0473-matchsticks-to-square/) | Medium |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0805-split-array-with-same-average](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0805-split-array-with-same-average/) | Hard |
@@ -1118,4 +1124,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0638-shopping-offers](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0638-shopping-offers/) | Medium |
 <!---LeetCode Topics End-->
