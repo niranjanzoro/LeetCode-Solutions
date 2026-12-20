@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1849-splitting-a-string-into-descending-consecutive-values/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [1904-the-number-of-full-rounds-you-have-played](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1904-the-number-of-full-rounds-you-have-played/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -159,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0845-longest-mountain-in-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0962-maximum-width-ramp](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/0962-maximum-width-ramp/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -258,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1824-minimum-sideway-jumps](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1928-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1964-find-the-longest-valid-obstacle-course-at-each-position/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/niranjanzoro/LeetCode-Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
